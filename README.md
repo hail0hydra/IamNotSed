@@ -14,3 +14,8 @@
 5. Delete line
 
 and many more. So I am learning it from this [resource](https://www.grymoire.com/Unix/Sed.html)
+
+
+# Tracker
+
+[here](https://www.grymoire.com/Unix/Sed.html#uh-4a)
